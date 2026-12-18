@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-21T08:18:34.266Z",
+  "generated": "2026-12-18T09:47:56.419Z",
   "source": "https://rest.jdn.co.il",
   "counts": {
     "total": 653,
@@ -10065,8 +10065,8 @@
       "modified": "2022-12-19T13:51:03",
       "city": "קריית ים",
       "precision": "address",
-      "lat": 32.8507102,
-      "lon": 35.0708844
+      "lat": 32.8336958,
+      "lon": 35.0754806
     },
     {
       "id": 1888,
