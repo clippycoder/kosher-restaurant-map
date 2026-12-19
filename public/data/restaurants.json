@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T09:47:56.419Z",
+  "generated": "2026-12-19T08:59:22.703Z",
   "source": "https://rest.jdn.co.il",
   "counts": {
     "total": 653,
@@ -1539,9 +1539,9 @@
       "link": "https://rest.jdn.co.il/rest/2396/",
       "modified": "2023-01-22T18:55:04",
       "city": "אריאל",
-      "precision": "street",
-      "lat": 32.101539179999996,
-      "lon": 35.17321058
+      "precision": "address",
+      "lat": 32.1016873,
+      "lon": 35.1737362
     },
     {
       "id": 2398,
@@ -1743,9 +1743,9 @@
       "link": "https://rest.jdn.co.il/rest/2426/",
       "modified": "2023-01-22T18:49:35",
       "city": "מעלה אדומים",
-      "precision": "city",
-      "lat": 31.786801,
-      "lon": 35.3146203
+      "precision": "address",
+      "lat": 31.771681,
+      "lon": 35.299526
     },
     {
       "id": 2422,
@@ -2788,9 +2788,9 @@
       "link": "https://rest.jdn.co.il/rest/2245/",
       "modified": "2023-01-15T13:30:35",
       "city": "מעלה אדומים",
-      "precision": "city",
-      "lat": 31.786801,
-      "lon": 35.3146203
+      "precision": "address",
+      "lat": 31.7740174,
+      "lon": 35.2990304
     },
     {
       "id": 2247,
@@ -3496,9 +3496,9 @@
       "link": "https://rest.jdn.co.il/rest/542/",
       "modified": "2022-12-05T15:45:37",
       "city": "גבעת שמואל",
-      "precision": "city",
-      "lat": 32.0769463,
-      "lon": 34.8524656
+      "precision": "address",
+      "lat": 32.0747656,
+      "lon": 34.8543437
     },
     {
       "id": 1477,
@@ -4619,9 +4619,9 @@
       "link": "https://rest.jdn.co.il/rest/2152/",
       "modified": "2023-01-09T16:13:27",
       "city": "מעלה אדומים",
-      "precision": "city",
-      "lat": 31.786801,
-      "lon": 35.3146203
+      "precision": "address",
+      "lat": 31.7714553,
+      "lon": 35.2986761
     },
     {
       "id": 2148,
@@ -4963,9 +4963,9 @@
       "link": "https://rest.jdn.co.il/rest/2050/",
       "modified": "2023-01-08T13:25:19",
       "city": "גוש עציון",
-      "precision": "city",
-      "lat": 31.689983,
-      "lon": 35.2298049
+      "precision": "address",
+      "lat": 31.645502,
+      "lon": 35.131782
     },
     {
       "id": 2048,
@@ -8176,9 +8176,9 @@
       "link": "https://rest.jdn.co.il/rest/1661/",
       "modified": "2022-12-15T12:29:09",
       "city": "מעלה אדומים",
-      "precision": "city",
-      "lat": 31.786801,
-      "lon": 35.3146203
+      "precision": "address",
+      "lat": 31.771681,
+      "lon": 35.299526
     },
     {
       "id": 1699,
@@ -8913,9 +8913,9 @@
       "link": "https://rest.jdn.co.il/rest/1734/",
       "modified": "2022-12-15T14:00:40",
       "city": "אריאל",
-      "precision": "street",
-      "lat": 32.101539179999996,
-      "lon": 35.17321058
+      "precision": "address",
+      "lat": 32.1009278,
+      "lon": 35.1715665
     },
     {
       "id": 1736,
@@ -10291,9 +10291,9 @@
       "link": "https://rest.jdn.co.il/rest/1575/",
       "modified": "2022-12-14T15:41:00",
       "city": "ביתר עילית",
-      "precision": "city",
-      "lat": 31.7018539,
-      "lon": 35.107317
+      "precision": "address",
+      "lat": 31.704103,
+      "lon": 35.116926
     },
     {
       "id": 1750,
@@ -11180,9 +11180,9 @@
       "link": "https://rest.jdn.co.il/rest/1500/",
       "modified": "2022-12-13T15:10:08",
       "city": "אפרת",
-      "precision": "street",
-      "lat": 31.67006053,
-      "lon": 35.16422049
+      "precision": "address",
+      "lat": 31.6730088,
+      "lon": 35.1655817
     },
     {
       "id": 1512,
